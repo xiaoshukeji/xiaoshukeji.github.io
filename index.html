@@ -1128,6 +1128,14 @@ h2{letter-spacing:-.018em}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"SiteNavigationElement","position":1,"name":"首页","url":"https://www.shurong.net.cn/"},{"@type":"SiteNavigationElement","position":2,"name":"产品与服务","url":"https://www.shurong.net.cn/products/"},{"@type":"SiteNavigationElement","position":3,"name":"案例展示","url":"https://www.shurong.net.cn/cases/"},{"@type":"SiteNavigationElement","position":4,"name":"关于我们","url":"https://www.shurong.net.cn/about/"},{"@type":"SiteNavigationElement","position":5,"name":"在线课程","url":"https://www.shurong.net.cn/learn/"},{"@type":"SiteNavigationElement","position":6,"name":"联系我们","url":"https://www.shurong.net.cn/contact/"}]}
 </script>
+<style>
+/* 页脚链接增多后，第十页底部预留高度，避免页脚遮挡友情链接（社区与支持） */
+#start .chapter-body{padding-bottom:120px}
+.foot-links{flex-wrap:wrap;row-gap:6px}
+@media(max-width:899px){
+  #start .chapter-body{padding-bottom:calc(240px + env(safe-area-inset-bottom))}
+}
+</style>
 </head>
 <body>
 
